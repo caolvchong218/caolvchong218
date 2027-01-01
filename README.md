@@ -8,6 +8,7 @@
 
 我把在 [Left to Solve](https://lefttosolve.com/) 随机领题叫作“抽卡”。我挑方向，让 Codex 分头试证、找反例，最后用 Lean 检查写下来的每一步。
 
+- **[我很喜欢的一道几何题 · 最小覆盖圆](https://caolvchong218.github.io/#triangles)**　三块或四块单位等边三角形，可以自由转动，内部不能重叠。圆的半径最小能到多少？拖动滑块看看两种摆法。两个最小半径都已用 Lean 4 证明。　[三块图解](https://caolvchong218.github.io/triangles-3.pdf) · [四块图解](https://caolvchong218.github.io/triangles-4.pdf) · [形式化证明](https://github.com/caolvchong218/triangle-disk-packings)
 - **[Erdős #151](https://caolvchong218.github.io/#erdos151)**　每个圈子都得有人代表，最少选几个人？从 47、48 两关开始，我们证明了猜想的上界对所有不超过 **66 个顶点**的图都成立。一般情形仍然开放。　[中文图解](https://caolvchong218.github.io/erdos-151.pdf) · [Lean 源码](https://github.com/caolvchong218/open-math-agents/tree/13ce2c826a83c412a6301ee6a6d85dfa6416802e)
 - **[另外五道 Erdős 题](https://caolvchong218.github.io/#erdos-notes)**　#295、#365、#770、#942 的归约已合入项目。#1191 找到的是一条辅助假设的反例。
 - **[一对孪生素数能用多少次？](https://caolvchong218.github.io/#prime-notes)**　用同一对 1,430 位素数，一次覆盖 1,014 个指数。[A212488 的存在性](https://github.com/caolvchong218/open-math-agents/blob/13ce2c826a83c412a6301ee6a6d85dfa6416802e/Lean/Twin10Extended.lean)已验证到 2036。
